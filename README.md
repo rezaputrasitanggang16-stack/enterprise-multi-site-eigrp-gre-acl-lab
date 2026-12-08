@@ -5,7 +5,7 @@ Implementasi jaringan multi-site (Site A &amp; Site B) menggunakan EIGRP AS 10, 
 
 Implementasi simulasi jaringan enterprise multi-site (**Site A** dan **Site B**) menggunakan **Cisco Packet Tracer**. Proyek ini mencakup segmentasi 11 VLAN, Switched Virtual Interface (SVI), Router-on-a-Stick, Layer 3 EtherChannel, dynamic routing EIGRP AS 10, GRE Tunnel site-to-site, NAT Overload, serta filtering lalu lintas menggunakan Standard dan Extended Access Control List (ACL).
 
-![Topologi Jaringan Multi-Site](images/01-topology-overview.png)
+![Topologi Jaringan Multi-Site](01-topology-overview.png)
 
 ---
 
